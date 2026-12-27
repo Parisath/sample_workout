@@ -1,1 +1,3 @@
-It is sample check
+@app.route("/")
+def add():
+return "hi"
